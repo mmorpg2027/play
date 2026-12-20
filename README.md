@@ -1,14 +1,16 @@
-# Evergreen
+# Cloudbound — Skyvale Online
 
-A small, dependency-free browser game prototype for a cozy fantasy MMORPG-style adventure loop: walking around, meeting a quest-giver, fighting monsters, and earning rewards.
+A dependency-free browser prototype inspired by the colorful fantasy MMORPG genre. It has a third-person-style follow camera, an original fantasy meadow, a Vagrant character, a starter quest, monster combat, XP and levels, and a summonable flying board.
 
 ## Play
 
 Open `index.html` in a modern browser.
 
 - **WASD / arrow keys** — move
-- **E** — talk to Mira, accept the quest, or collect its reward
-- **Space** — attack a nearby slime
+- **F** — summon or store your flying board
+- **Shift** — boost while flying
+- **E** — talk to Scout Luma and progress her quest
+- **Space** — attack nearby Sproutlings (attack reach is greater while flying)
 - **Escape** — close a dialog
 
-Chase off three slimes to complete Mira's quest. Defeated slimes award XP and gold; turning in the quest awards an additional 20 XP and 10 gold. This is a local single-player prototype, not yet a networked MMORPG. A multiplayer version would need a server-authoritative simulation, persistence, accounts, and shared-world sessions.
+Defeat three Sproutlings and return to Luma for 20 EXP and 15 Penya. Slimes grant 6 EXP and 2 Penya each. Progress is local to the current page and resets on reload. This is still a single-player prototype, not a networked MMORPG; shared-world multiplayer, persistence, parties, and character classes would need a server and additional systems.
